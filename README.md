@@ -3,7 +3,7 @@
 Este projeto é uma página de cadastro dinâmica que utiliza a **Fetch API** para realizar a busca automática de endereços a partir do CEP informado pelo usuário. Desenvolvido durante o curso de JavaScript da Alura, focado em requisições assíncronas e tratamento de dados.
 
 ## 🔗 Link do Projeto
-🚀 [Clique aqui para acessar o projeto online](COLE_SEU_LINK_AQUI)
+🚀 [Clique aqui para acessar o projeto online](https://rafael-gtavares.github.io/js-consumo-api-viacep/)
 
 ---
 
